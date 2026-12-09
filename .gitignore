@@ -1,0 +1,12 @@
+# Entorno virtual (Streamlit Cloud instala todo desde requirements.txt)
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos de macOS
+.DS_Store
+
+# Configuración local de Claude
+.claude/
